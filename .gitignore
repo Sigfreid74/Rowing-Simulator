@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Application/user data
+Rowing/
+rowing_ghost_*.json
+rowing_results.csv
+map_cache/
+*.log
+
+# Local video and sync files (large or user-owned media)
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.m4v
+*sync*.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

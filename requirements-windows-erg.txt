@@ -1,0 +1,2 @@
+# Windows libusb DLL/backend support. Install after requirements-erg.txt.
+libusb-package>=1.0

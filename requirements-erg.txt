@@ -1,0 +1,4 @@
+# Common Python packages for real Concept2 USB/HID communication.
+-r requirements.txt
+pyusb>=1.2
+hidapi>=0.14

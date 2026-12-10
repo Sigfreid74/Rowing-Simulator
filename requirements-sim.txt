@@ -1,0 +1,2 @@
+# Optional: NumPy for Py3Row's simulated erg backend (--erg sim / pm4_diag.py --sim).
+numpy>=1.24
